@@ -1,0 +1,17 @@
+{
+  "name": "human-context-dossier",
+  "version": "0.1.0",
+  "description": "Claude-native skill for reading, reasoning over, and extending structured health-access dossiers for low-resource jurisdictions. Loads the dossier schema and worked examples so Claude can map a person's access matrix, find where model-repair could bite, and draft new jurisdiction records from public data.",
+  "author": {
+    "name": "areporeporepo"
+  },
+  "license": "CC0-1.0",
+  "keywords": [
+    "health-access",
+    "global-health",
+    "low-resource",
+    "case-study",
+    "dossier",
+    "ai-for-health"
+  ]
+}

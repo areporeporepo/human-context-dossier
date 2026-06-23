@@ -1,0 +1,127 @@
+# Human Context Dossier — structured record
+# Persona: "M" (composite, not a real identifiable person)
+# Schema version: 0.1  (see ../SCHEMA.md)
+#
+# NOTE ON NUMBERS: every figure below is a *representative estimate* drawn from
+# public Vietnam demographic/economic/health data, not a measurement of any real
+# individual. Each carries a `source` and a `confidence`. Verify before citing.
+
+schema_version: "0.1"
+record_id: "m-vietnam-0001"
+persona_label: "M"
+is_composite: true
+note: >
+  M is a composite standing in for a working-age woman living with a chronic
+  pain condition in urban Vietnam. The subject of this dossier is not M as an
+  individual but the socioeconomic + health-access matrix she is embedded in.
+
+# ---------------------------------------------------------------------------
+demographics:
+  age: 42
+  age_basis: "representative working-age adult"
+  sex: female
+  household_size: 4
+  education: "upper-secondary / vocational"
+  occupation: "informal-sector / small commerce"
+  confidence: representative
+
+location:
+  country: "Vietnam"
+  setting: "urban"
+  region_example: "Hai Phong (northern port city, ~3rd largest in Vietnam)"
+  note: >
+    Hai Phong chosen deliberately: a major industrial port city — NOT a remote
+    village — yet still a tier below Hanoi for specialist capacity. Patients are
+    routinely referred 100+ km to Hanoi central hospitals for what local
+    facilities can't handle. Access barriers persist even in a big city; rural is
+    strictly worse.
+  confidence: representative
+
+economics:
+  currency: "VND"
+  monthly_household_income_vnd: 12000000     # ~ USD 470
+  monthly_household_income_usd_approx: 470
+  national_gdp_per_capita_usd_approx: 4300
+  income_source: "informal + irregular"
+  financial_buffer: "thin; a health shock is a household-budget shock"
+  source: "World Bank / GSO Vietnam (representative, 2023-era)"
+  confidence: representative
+
+# ---------------------------------------------------------------------------
+# THE SPINE OF THIS CASE: a 15-year chronic condition meeting a two-tier system
+health:
+  condition:
+    type: "chronic pain (unresolved / under-managed)"
+    duration_years: 15
+    diagnosis_status: "incomplete — bounced between providers, no durable management plan"
+    daily_impact: "persistent; affects work capacity and sleep"
+  insurance:
+    scheme: "BHYT (Bảo hiểm y tế) — national social health insurance"
+    nominal_population_coverage_pct: 90
+    effective_depth: "shallow"
+    why_shallow:
+      - "reimbursement tied to an assigned public facility; referrals are friction-heavy"
+      - "low reimbursement rates; meaningful copays and excluded services"
+      - "the private care people actually seek sits largely OUTSIDE BHYT"
+    net_effect: "high out-of-pocket exposure despite nominal 'coverage'"
+    source: "Vietnam Social Security / WHO Vietnam (representative)"
+    confidence: representative
+  out_of_pocket_share_of_health_spend_pct: 40
+  out_of_pocket_note: "Vietnam OOP health spending has historically sat near ~40% of total health expenditure."
+  access_paths:
+    public_hospital:
+      availability: "exists, nominally covered by BHYT"
+      lived_reality:
+        - "extreme overload — bed-sharing, long queues, short consults"
+        - "equipment shortages and uneven diagnostic capacity"
+        - "central hospitals (e.g. tertiary referral) absorb cases lower tiers can't handle"
+      effective_access: "low quality-adjusted access despite formal coverage"
+    private_doctor:
+      availability: "available in cities, fast, perceived higher quality"
+      cost: "out-of-pocket; largely outside BHYT"
+      incentive_note: "fee-for-service — provider revenue rises with visits/tests, not with resolution"
+      effective_access: "gated by ability to pay"
+  the_trap: >
+    Formal coverage (BHYT) routes M to overloaded, under-equipped public
+    facilities; the responsive care (private) is pay-out-of-pocket and
+    fee-for-service. After 15 years she has spending and visits but no durable
+    management plan. Coverage on paper, no resolution in practice.
+
+# ---------------------------------------------------------------------------
+hardware_and_access:
+  devices:
+    smartphone: true
+    smartphone_share_of_value: "primary computing + internet device"
+    laptop_or_pc: false
+  connectivity:
+    mobile_data: true
+    home_broadband: "intermittent / shared"
+  national_context:
+    smartphone_penetration_pct_approx: 78
+    confidence: representative
+  significance: >
+    M's entire information surface — health info, payments, social proof,
+    provider reputation — is mediated through a phone. Any AI health tool that
+    cannot meet her on a low-end Android phone, in Vietnamese, does not reach her.
+
+medications:
+  access_route: "pharmacy-direct common; many drugs obtainable without a managed plan"
+  managed_regimen: false
+  note: "self-directed analgesic use over years without a coordinated treatment plan is a documented pattern for under-managed chronic pain."
+  confidence: representative
+
+social_and_media_access:
+  primary_platforms: ["Facebook", "Zalo", "TikTok"]
+  health_information_source: "social feeds + word-of-mouth + pharmacist"
+  significance: >
+    Health beliefs and provider choices are shaped substantially by social
+    platforms and informal networks, not by a coordinating clinician.
+
+# ---------------------------------------------------------------------------
+time_and_place_context:
+  snapshot_year: 2026
+  framing: >
+    Time and place are CONTEXT, not the subject. The structural pattern —
+    nominal coverage + overloaded public supply + pay-to-access private tier +
+    misaligned incentives — recurs across many low- and middle-income
+    jurisdictions. M is one instantiation of a transferable structure.
