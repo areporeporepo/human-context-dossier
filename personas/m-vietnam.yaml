@@ -88,6 +88,58 @@ health:
     management plan. Coverage on paper, no resolution in practice.
 
 # ---------------------------------------------------------------------------
+# TREATMENT ARM: the disease-treating machines actually reachable from here.
+# Hardware presence is binary and verifiable; it is part of the access trap.
+treatment_hardware:
+  photon_radiotherapy:
+    available_in_country: true
+    nearest_to_haiphong: "Hanoi (K Hospital, Bach Mai) — referral, ~100+ km"
+    techniques: ["3D-CRT", "IMRT"]
+    manufacturers: ["Varian (Siemens Healthineers)", "Elekta", "Accuray"]
+    confidence: representative
+  proton_therapy:
+    available_in_country: false
+    status_2025: "none operational in Vietnam; patients travel to Singapore/Thailand, cost tens of thousands USD"
+    planned_centers: ["K Hospital (Hanoi)", "Hue Central", "Cho Ray (HCMC)"]
+    planned_timeline: "investment from 2025, completion 2026-2030"
+    nearest_to_haiphong_when_built: "Hanoi (K Hospital) — still a referral, not local"
+    manufacturers: ["IBA", "Varian/Siemens", "Hitachi", "Mevion", "Sumitomo"]
+    confidence: sourced
+    source: "Tuoi Tre / SGGP / VietnamPlus, 2025"
+  heavy_ion_therapy:
+    available_in_country: false
+    manufacturers: ["Toshiba/Hitachi (Japan/QST)", "Siemens (Heidelberg HIT)"]
+    confidence: sourced
+  national_cancer_scale:
+    new_cases_per_year_approx: 169547
+    share_needing_radiotherapy_pct: 60
+    share_meeting_proton_group1_pct: 5
+    source: "VietnamPlus / ASTRO indications, 2025"
+  note: >
+    Even the advanced treatment hardware repeats M's trap: it isn't in Hai Phong,
+    isn't yet in-country for protons, and when built sits in Hanoi/Hue/HCMC —
+    gated by distance and out-of-pocket cost. See ../TREATMENT-AND-PREVENTION.md.
+
+# PREVENTION ARM: the environment that makes disease more or less likely.
+prevention_environment:
+  clean_air:
+    pm25_vs_who_guideline: "likely well above WHO 5 ug/m3 annual guideline"
+    drivers: ["industrial port activity", "traffic", "factories"]
+    confidence: representative
+  clean_water:
+    note: "piped-water safety / contamination — record per district"
+    confidence: uncertain
+  quiet:
+    note: "meaningful ambient noise load (port, traffic, industry)"
+    confidence: representative
+  green_nature_access:
+    note: "limited per-capita green space relative to need"
+    confidence: representative
+  framing: >
+    Prevention (clean air, water, quiet, nature) is the cheapest health win and the
+    least funded — the same incentive gap as the rest of this dossier.
+
+# ---------------------------------------------------------------------------
 hardware_and_access:
   devices:
     smartphone: true

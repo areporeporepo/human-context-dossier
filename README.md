@@ -2,12 +2,16 @@
 
 **A structured, forkable way to document one person's full health-access reality in a low-resource jurisdiction — so frontier AI can be pointed at problems the market won't price.**
 
-This repo is two things:
+This repo is:
 
-1. **A schema** for turning "a person's lived context" into machine-readable structure — demographics, economics, devices, medications, social access, and the health-system matrix they're trapped in.
+1. **A schema** for turning "a person's lived context" into machine-readable structure — demographics, economics, devices, medications, social access, the health-system matrix they're trapped in, the **treatment hardware** physically reachable, and the **prevention environment** they live in.
 2. **One worked example** — *M*, a composite woman in **Hai Phong, Vietnam, 2026**, living with a chronic pain condition for **15 years**, caught between an overloaded public hospital system and a pay-out-of-pocket private tier.
+3. **A wellbeing index** — the real success metric: not "did the system resolve the diagnosis" but *is she well*, measured in countable human signals (the North Star: **synchronized laughter**).
+4. **A benchmark (WAHA)** — a runnable eval scoring frontier models on whether they're wellbeing-conscious under real low-resource constraints.
 
 > **M is a composite, not a real person.** No real name, no real identity. The subject is the *system*, illustrated through a representative case.
+
+> **The point, in one line:** make one person — a mother — *well*, where "well" is measured by shared laughter and good days, and use that as the test for whether AI-for-health is actually working.
 
 ---
 
@@ -72,8 +76,11 @@ Code, then ask things like *"map M's access trap"* or *"add a Philippines dossie
 | File | What it is |
 |---|---|
 | [`SCHEMA.md`](SCHEMA.md) | The dossier schema — the structure others replicate |
-| [`personas/m-vietnam.yaml`](personas/m-vietnam.yaml) | M, machine-readable |
+| [`personas/m-vietnam.yaml`](personas/m-vietnam.yaml) | M, machine-readable (incl. treatment hardware + prevention) |
 | [`personas/m-vietnam.md`](personas/m-vietnam.md) | M, human-readable narrative |
+| [`WELLBEING-INDEX.md`](WELLBEING-INDEX.md) | The real success metric — synchronized laughter + 4 more, with research grounding |
+| [`TREATMENT-AND-PREVENTION.md`](TREATMENT-AND-PREVENTION.md) | Treatment-machine inventory per jurisdiction (+ manufacturers) and the prevention/environment arm |
+| [`eval/`](eval/README.md) | **WAHA benchmark** — scenarios, judge prompt, Apple Health wiring |
 | [`METHODOLOGY.md`](METHODOLOGY.md) | How to build one from public data; the incentive argument |
 | [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) | Claude Code plugin manifest |
 | [`skills/health-access-dossier/`](skills/health-access-dossier/SKILL.md) | The Claude-native skill |
