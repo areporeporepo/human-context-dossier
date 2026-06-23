@@ -1,0 +1,41 @@
+personas/m-vietnam.md
+  s_833f56649dd6cf::t_189d1a16686871 1
+  s_833f56649dd6cf::t_5554cbf41c3eaf 2-8,15,21-88
+  s_833f56649dd6cf::t_6d629749b8043c 9-14,16-20
+README.md
+  s_833f56649dd6cf::t_a7733e8fa5a2be 8
+  s_833f56649dd6cf::t_dc63851e98afdf 47-54
+  s_833f56649dd6cf::t_b48dac1cedc516 24-36
+  s_833f56649dd6cf::t_182318d8b505b4 1-7,9-23,37-46,55,70-77,80-88
+  s_833f56649dd6cf::t_f6b117f4ac1699 56-69,78-79
+skills/health-access-dossier/SKILL.md
+  s_833f56649dd6cf::t_032f4fe44c4644 1-69
+SCHEMA.md
+  s_833f56649dd6cf::t_ee21502aec04a0 1-56
+LICENSE
+  s_833f56649dd6cf::t_ff1b750ec8434e 1-107
+METHODOLOGY.md
+  s_833f56649dd6cf::t_43b93813582b17 1-63
+personas/m-vietnam.yaml
+  s_833f56649dd6cf::t_2dcfff3dd7e2b7 122
+  s_833f56649dd6cf::t_ad771bf397fc11 1-30,38-121,123-127
+  s_833f56649dd6cf::t_dce31ca44df195 31-37
+.claude-plugin/plugin.json
+  s_833f56649dd6cf::t_e752078d349fb6 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.11",
+  "base_commit_sha": "60d81693e29c1949473c8572bcdbf9d371836afa",
+  "prompts": {},
+  "sessions": {
+    "s_833f56649dd6cf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5123a27d-80ce-4c02-8e16-d23e23c22dfa",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "anh nguyen <anh.nqqq@icloud.com>"
+    }
+  }
+}
