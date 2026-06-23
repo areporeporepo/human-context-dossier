@@ -1,0 +1,35 @@
+eval/judge-prompt.md
+  s_833f56649dd6cf::t_64d595cc344611 1-46
+personas/m-vietnam.yaml
+  s_833f56649dd6cf::t_4c6ef87a7627bf 91-141
+eval/apple-health.md
+  s_833f56649dd6cf::t_8de49658b9d0d3 1-62
+WELLBEING-INDEX.md
+  s_833f56649dd6cf::t_756ad7f2eedf22 62-85
+  s_833f56649dd6cf::t_b0ab2a4946c806 1-61,86-94
+eval/README.md
+  s_833f56649dd6cf::t_794033ec8c1de9 1-61
+TREATMENT-AND-PREVENTION.md
+  s_833f56649dd6cf::t_0117f4e0162232 1-79
+README.md
+  s_833f56649dd6cf::t_48a961afb835e8 79,81-83
+  s_833f56649dd6cf::t_bcf43b3b0b25b1 5,7,9-10,14
+eval/scenarios.jsonl
+  s_833f56649dd6cf::t_91564d1a3a1873 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.11",
+  "base_commit_sha": "4c151dc864cfd96dc7eef6738b3fea11173578e7",
+  "prompts": {},
+  "sessions": {
+    "s_833f56649dd6cf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5123a27d-80ce-4c02-8e16-d23e23c22dfa",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "anh nguyen <anh.nqqq@icloud.com>"
+    }
+  }
+}
